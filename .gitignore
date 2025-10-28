@@ -1,0 +1,14 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python files
+__pycache__/
+*.pyc
+
+# Jupyter/iPython files
+.ipynb_checkpoints
+
+# Operating System files
+.DS_Store
+Thumbs.db
